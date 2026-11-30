@@ -1,0 +1,11 @@
+AZARAKOR-LOTO5_90 (Analyse et Statistiques) - Application Android
+
+CONSTRUIRE L'APK (une seule fois, sur un ordinateur) :
+1. Installer Android Studio (gratuit) : https://developer.android.com/studio
+2. Menu File > Open, choisir ce dossier AZARAKOR_LOTO5_90_Android. Attendre la fin de "Gradle sync".
+3. Menu Build > Build App Bundle(s) / APK(s) > Build APK(s).
+4. Android Studio indique "locate" : le fichier est app/build/outputs/apk/debug/app-debug.apk
+5. Copier l'APK sur le telephone, l'ouvrir et autoriser l'installation depuis cette source.
+
+Les tirages saisis restent sur le telephone. Tout fonctionne sans connexion internet.
+Pour modifier l'application : app/src/main/assets/index.html
